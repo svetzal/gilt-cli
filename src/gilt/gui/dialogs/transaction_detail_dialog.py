@@ -74,7 +74,9 @@ class TransactionDetailDialog(QDialog):
             form.addRow("Source file:", self._label(txn.source_file))
         return group
 
-    def _build_enrichment_section(self, enrichment: EnrichmentData, txn_currency: str | None) -> QGroupBox:
+    def _build_enrichment_section(
+        self, enrichment: EnrichmentData, txn_currency: str | None
+    ) -> QGroupBox:
         """Build the receipt enrichment group box."""
         group = QGroupBox("Receipt Enrichment")
         form = QFormLayout(group)
