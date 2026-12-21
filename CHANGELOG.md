@@ -5,6 +5,9 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 ### Security
+- Accept CVE-2026-92786 (`lightgbm`, optional `ml` extra) until 2027-03-21. No
+  fixed release exists, and gilt never computes the SHAP values it affects. The
+  reason and expiry are in `.supply-chain-allow.json`.
 - Bump transitive dev dependency `msgpack` 1.2.2 -> 1.2.4 (via `pip-audit` ->
   `cachecontrol`) to remediate CVE-2026-114613 (fixed in 1.2.3). Lockfile only;
   no runtime dependency change.

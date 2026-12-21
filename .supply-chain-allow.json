@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "allowed": [
+    {
+      "cve": "CVE-2026-92786",
+      "reason": "Out-of-bounds write in LightGBM when it computes SHAP values from a crafted text model file. Alias: GHSA-fhjh-xqqj-cjf5. lightgbm is only in gilt's optional ml extra. gilt trains its own LGBMClassifier and calls predict and predict_proba (src/gilt/ml/duplicate_classifier.py). It never requests SHAP values or opens a LightGBM text model file. Accepted by Stacey 2026-12-21. lightgbm 4.7.0 is the latest release and is affected, so no fixed version exists; re-check at expiry.",
+      "expires": "2027-03-21"
+    }
+  ]
+}
