@@ -1,4 +1,4 @@
-# Gilt
+# <img src="src/gilt/gui/resources/gilt.svg" width="48" alt=""> Gilt
 
 A **local-only, privacy-first** command-line tool for managing personal gilt data from multiple bank accounts.
 

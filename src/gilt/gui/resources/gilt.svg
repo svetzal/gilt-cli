@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+<title>Gilt | Allocation</title>
+<defs><linearGradient id="tile" x2=".3" y2="1"><stop stop-color="#102E32"/><stop offset="1" stop-color="#061C22"/></linearGradient><linearGradient id="gold" x2=".45" y2="1"><stop stop-color="#FFEAB0"/><stop offset="1" stop-color="#EAA639"/></linearGradient></defs>
+<rect width="100" height="100" rx="23" fill="url(#tile)"/>
+<path fill="url(#gold)" d="M47 9A41 41 0 1 0 91 50V45H49V59H75.5A27 27 0 1 1 47 23Z"/><path d="M53 9A41 41 0 0 1 83 25L72 34A27 27 0 0 0 53 23Z" fill="#76dfc3"/></svg>

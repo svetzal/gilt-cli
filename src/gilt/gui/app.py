@@ -11,7 +11,7 @@ import logging
 import sys
 from pathlib import Path
 
-from PySide6.QtGui import QPalette
+from PySide6.QtGui import QIcon, QPalette
 from PySide6.QtWidgets import QApplication
 
 from gilt.gui.main_window import MainWindow
@@ -115,15 +115,19 @@ class ThemeManager:
                     window.on_theme_changed(new_theme)
 
 
+def configure_application_identity(app: QApplication) -> None:
+    app.setApplicationName("Gilt")
+    app.setOrganizationName("Mojility")
+    app.setOrganizationDomain("mojility.com")
+    app.setWindowIcon(QIcon(str(Path(__file__).parent / "resources" / "gilt.svg")))
+
+
 def main():
     """Main entry point for the GUI application."""
     # Create application
     app = QApplication(sys.argv)
 
-    # Set application metadata
-    app.setApplicationName("Gilt")
-    app.setOrganizationName("Mojility")
-    app.setOrganizationDomain("mojility.com")
+    configure_application_identity(app)
 
     # Create theme manager
     theme_manager = ThemeManager(app)
